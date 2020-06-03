@@ -28,4 +28,26 @@ listings: Summarized listings information for Amsterdam.
 ### Data Understanding
 
 In this section i will try to understand each dataset and get a feeling about the different columns provided
-
+{
+ "cells": [
+  {
+   "cell_type": "code",
+   "execution_count": 5,
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# import python libraries\n",
+    "import pandas as pd\n",
+    "import numpy as np\n",
+    "import time \n",
+    "import matplotlib.pyplot as plt\n",
+    "import seaborn as sns\n",
+    "from sklearn.preprocessing import Imputer\n",
+    "from sklearn.preprocessing import StandardScaler,MinMaxScaler\n",
+    "from datetime import datetime\n",
+    "from sklearn.cluster import KMeans\n",
+    "from sklearn.preprocessing import minmax_scale\n",
+    "\n",
+    "%matplotlib inline"
+   ]
+  }
