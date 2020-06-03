@@ -19,13 +19,33 @@ CRISP-DM (Cross-Industry Standard Process for Data Mining) consists of:
 
 The data can be found [link](http://insideairbnb.com/get-the-data.html). The files of interest for the current analysis are:
 
-detailed_listings: Detailed listings for Amsterdam.
+* detailed_listings: Detailed listings for Amsterdam.
 
-calendar: Detailed calendar data for listings in Amsterdam.
+* calendar: Detailed calendar data for listings in Amsterdam.
 
-listings: Summarized listings information for Amsterdam.
+* listings: Summarized listings information for Amsterdam.
 
 ### Data Understanding
 
 In this section i will try to understand each dataset and get a feeling about the different columns provided
 
+```
+# import python libraries
+import pandas as pd
+import numpy as np
+import time 
+import matplotlib.pyplot as plt
+import seaborn as sns
+from sklearn.preprocessing import Imputer
+from sklearn.preprocessing import StandardScaler,MinMaxScaler
+from datetime import datetime
+from sklearn.cluster import KMeans
+from sklearn.preprocessing import minmax_scale
+
+%matplotlib inline
+
+# read the listings data
+
+list_df = pd.read_csv('listings.csv')
+list_df.head()
+```
