@@ -28,16 +28,4 @@ listings: Summarized listings information for Amsterdam.
 ### Data Understanding
 
 In this section i will try to understand each dataset and get a feeling about the different columns provided
-`# import python libraries
-import pandas as pd
-import numpy as np
-import time 
-import matplotlib.pyplot as plt
-import seaborn as sns
-from sklearn.preprocessing import Imputer
-from sklearn.preprocessing import StandardScaler,MinMaxScaler
-from datetime import datetime
-from sklearn.cluster import KMeans
-from sklearn.preprocessing import minmax_scale
 
-%matplotlib inline`
